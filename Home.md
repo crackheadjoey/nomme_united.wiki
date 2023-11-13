@@ -1,1 +1,1 @@
-Welcome to the nomme_united wiki!
+See on veebileht fc Nõmme United jalgpalli tiimile :)
